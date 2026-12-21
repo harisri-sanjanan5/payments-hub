@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Synthetic pain.001 for tests. All parties, accounts and identifiers are fictional. -->
+<Document xmlns="urn:iso:std:iso:20022:tech:xsd:pain.001.001.09">
+  <CstmrCdtTrfInitn>
+    <GrpHdr>
+      <MsgId>BWOS-20261221-0001</MsgId>
+      <CreDtTm>2026-12-21T09:12:44-05:00</CreDtTm>
+      <NbOfTxs>3</NbOfTxs>
+      <CtrlSum>314200.00</CtrlSum>
+      <InitgPty><Nm>Brightwater Orchard Supply Co</Nm></InitgPty>
+    </GrpHdr>
+    <PmtInf>
+      <PmtInfId>BWOS-PMT-01</PmtInfId>
+      <PmtMtd>TRF</PmtMtd>
+      <PmtTpInf><InstrPrty>NORM</InstrPrty></PmtTpInf>
+      <ReqdExctnDt><Dt>2026-12-21</Dt></ReqdExctnDt>
+      <Dbtr>
+        <Nm>Brightwater Orchard Supply Co</Nm>
+        <PstlAdr><Ctry>US</Ctry></PstlAdr>
+      </Dbtr>
+      <DbtrAcct><Id><Othr><Id>4001002001</Id></Othr></Id></DbtrAcct>
+      <DbtrAgt><FinInstnId><ClrSysMmbId><ClrSysId><Cd>USABA</Cd></ClrSysId><MmbId>152073419</MmbId></ClrSysMmbId></FinInstnId></DbtrAgt>
+      <CdtTrfTxInf>
+        <PmtId><EndToEndId>BWOS-INV-1184</EndToEndId></PmtId>
+        <Amt><InstdAmt Ccy="USD">4200.00</InstdAmt></Amt>
+        <CdtrAgt><FinInstnId><ClrSysMmbId><ClrSysId><Cd>USABA</Cd></ClrSysId><MmbId>159300266</MmbId></ClrSysMmbId></FinInstnId></CdtrAgt>
+        <Cdtr><Nm>Lindqvist Irrigation Services</Nm><PstlAdr><Ctry>US</Ctry></PstlAdr></Cdtr>
+        <CdtrAcct><Id><Othr><Id>778812340</Id></Othr></Id></CdtrAcct>
+        <Purp><Cd>SUPP</Cd></Purp>
+        <RmtInf><Ustrd>INV-2026-1184 drip line parts</Ustrd></RmtInf>
+      </CdtTrfTxInf>
+      <CdtTrfTxInf>
+        <PmtId><EndToEndId>BWOS-LAND-0007</EndToEndId></PmtId>
+        <Amt><InstdAmt Ccy="USD">300000.00</InstdAmt></Amt>
+        <CdtrAgt><FinInstnId><ClrSysMmbId><ClrSysId><Cd>USABA</Cd></ClrSysId><MmbId>164488128</MmbId></ClrSysMmbId></FinInstnId></CdtrAgt>
+        <Cdtr><Nm>Coldwell Valley Land Trust</Nm><PstlAdr><Ctry>US</Ctry></PstlAdr></Cdtr>
+        <CdtrAcct><Id><Othr><Id>55120098</Id></Othr></Id></CdtrAcct>
+        <RmtInf><Ustrd>Parcel 7 deposit</Ustrd></RmtInf>
+      </CdtTrfTxInf>
+    </PmtInf>
+    <PmtInf>
+      <PmtInfId>BWOS-PMT-02</PmtInfId>
+      <PmtMtd>TRF</PmtMtd>
+      <ReqdExctnDt><DtTm>2026-12-22T09:00:00-05:00</DtTm></ReqdExctnDt>
+      <Dbtr>
+        <Nm>Brightwater Orchard Supply Co</Nm>
+        <PstlAdr><Ctry>US</Ctry></PstlAdr>
+      </Dbtr>
+      <DbtrAcct><Id><Othr><Id>4001002001</Id></Othr></Id></DbtrAcct>
+      <DbtrAgt><FinInstnId><BICFI>AURNUS30XXX</BICFI></FinInstnId></DbtrAgt>
+      <CdtTrfTxInf>
+        <PmtId><EndToEndId>BWOS-EU-0412</EndToEndId></PmtId>
+        <Amt><InstdAmt Ccy="EUR">10000.00</InstdAmt></Amt>
+        <CdtrAgt><FinInstnId><BICFI>EXMPDEF0XXX</BICFI></FinInstnId></CdtrAgt>
+        <Cdtr><Nm>Feldmann Agrartechnik GmbH</Nm><PstlAdr><Ctry>DE</Ctry></PstlAdr></Cdtr>
+        <CdtrAcct><Id><IBAN>DE89370400440532013000</IBAN></Id></CdtrAcct>
+        <RmtInf><Ustrd>PO 88-4412 harvester spares</Ustrd></RmtInf>
+      </CdtTrfTxInf>
+    </PmtInf>
+  </CstmrCdtTrfInitn>
+</Document>
