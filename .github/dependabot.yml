@@ -34,5 +34,6 @@ updates:
       # Moving to a newer Java is a platform decision, not a dependency bump.
       - dependency-name: "eclipse-temurin"
         update-types: ["version-update:semver-major"]
+      # The builder image's Java version lives in its tag suffix (3.9-eclipse-temurin-21), which
+      # update-types cannot express, so builder images are updated by hand with the Java version.
       - dependency-name: "maven"
-        update-types: ["version-update:semver-major", "version-update:semver-minor"]
